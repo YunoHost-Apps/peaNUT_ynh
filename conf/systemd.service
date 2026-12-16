@@ -10,6 +10,8 @@ WorkingDirectory=__INSTALL_DIR__
 Environment="PATH=__PATH_WITH_NODEJS__"
 Environment="PORT=__PORT__"
 EnvironmentFile=__INSTALL_DIR__/.env
+Environment=SETTINGS_FILE=__DATA_DIR__/settings.yml
+Environment=AUTH_FILE_PATH=__DATA_DIR__/auth.yaml
 ExecStart=__NODEJS_DIR__/node __INSTALL_DIR__/.next/standalone/entrypoint.mjs
 Restart=on-failure
 RestartSec=5
