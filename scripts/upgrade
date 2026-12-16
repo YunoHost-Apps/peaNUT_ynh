@@ -17,6 +17,11 @@ ynh_script_progression "Stopping $app's systemd service..."
 # DOWNLOAD, CHECK AND UNPACK SOURCE
 #=================================================
 
+if ynh_app_upgrading_from_version_before 6.2.0~ynh2; then
+cp -a "$install_dir/.next/standalone/config/settings.yml" "$data_dir/settings.yml"
+cp -a "$install_dir/.next/standalone/config/auth.yaml" "$data_dir/auth.yaml"
+fi
+
 ynh_script_progression "Upgrading source files..."
 
     ynh_setup_source --dest_dir="$install_dir" --full_replace 
