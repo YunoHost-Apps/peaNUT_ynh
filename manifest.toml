@@ -7,7 +7,7 @@ name = "PeaNUT"
 description.en = "A tiny dashboard for Network UPS Tools"
 description.fr = "Tableau de bord pour onduleurs"
 
-version = "6.4.0~ynh1"
+version = "6.5.0~ynh1"
 
 maintainers = ["otm33GH"]
 
@@ -90,8 +90,8 @@ ram.runtime = "50M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/Brandawg93/PeaNUT/archive/refs/tags/v6.4.0.tar.gz"
-    sha256 = "eb3dfdd33e61fb36535c505df86b1a099fe77a7541d1feb4c2aba553626bc7b1"
+    url = "https://github.com/Brandawg93/PeaNUT/archive/refs/tags/v6.5.0.tar.gz"
+    sha256 = "95534ec47daa239318369ae2ec527d42e6c34cadcc43d84a10b08429849e107f"
     autoupdate.strategy = "latest_github_tag"
 
     [resources.system_user]
